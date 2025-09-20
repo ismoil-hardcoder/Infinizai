@@ -1,0 +1,97 @@
+/* 🔥 Background full screen */
+.subscribe-section {
+  background: url("../images/IMAGE\ \(26\).png") no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.hidden {
+  display: none;
+}
+
+#message {
+  margin-top: 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #2e2511;
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* 🔥 Markazda text */
+.footer1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  color: white;
+}
+
+.footer1 h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.footer1 p {
+  font-size: 1rem;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* 🔥 Subscribe form */
+.subscribe-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  max-width: 500px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.subscribe-box input {
+  flex: 1;
+  min-width: 200px;
+  padding: 40px 60px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  text-align: center;
+}
+
+.subscribe-box button {
+  background: #42b7ff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.subscribe-box button:hover {
+  background: #1e9ce8;
+}
+
+/* 📱 Mobil uchun responsive */
+@media (max-width: 600px) {
+  .footer1 h1 {
+    font-size: 2rem;
+  }
+
+  .subscribe-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .subscribe-box input,
+  .subscribe-box button {
+    width: 100%;
+  }
+}

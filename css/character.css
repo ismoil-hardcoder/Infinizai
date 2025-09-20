@@ -1,0 +1,255 @@
+.character-section {
+  background-color: #2c2f36; /* fon rang */
+  padding: 50px 20px;
+}
+
+.character-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.character-image img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 30px;
+}
+
+.character-content {
+  max-width: 600px;
+  color: white;
+}
+
+.character-container h2 {
+  margin-bottom: 27px;
+  font-family: Orbitron;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 48px;
+  line-height: 58px;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+}
+
+.section-title {
+  margin-bottom: 27px;
+  font-family: Orbitron;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 48px;
+  line-height: 58px;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+  max-width: 374px;
+  text-align: center;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.section-desc {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+.slider {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.slider img {
+  border-radius: 10px;
+  max-width: 200px;
+}
+
+.character2 {
+  padding-left: 0px;
+}
+
+.container2 {
+  padding: 50px 460px;
+}
+
+.slider-track {
+  display: flex; /* Barcha img yonma-yon chiqadi */
+  gap: 20px;
+  overflow: hidden;
+}
+
+.slide {
+  flex: 0 0 auto; /* Har bir rasm o'z joyini oladi */
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.character-section {
+  background-color: #2b2b2b; /* Orqa fon */
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.character-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px; /* Markazdan chiqmasligi uchun */
+  width: 100%;
+  gap: 40px; /* Rasm va matn orasidagi masofa */
+}
+
+.character-img {
+  max-width: 300px;
+  border-radius: 20px;
+}
+
+.character-text {
+  max-width: 500px;
+  color: white;
+  font-family: "Orbitron", sans-serif;
+}
+
+.slide.active {
+  transform: scale(1.05); /* Active rasmni biroz kattaroq qilish */
+}
+.sniper-womens {
+  width: 100%;
+}
+
+.element-parent {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  height: 80vh; /* balandlikni katta qildim */
+}
+
+.element-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: "Orbitron", sans-serif;
+  font-size: 40px; /* yozuv kattaroq bo'lsin */
+  font-weight: bold;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Har bir qism uchun fon rasmlari */
+.element1 {
+  background-image: url("../images/IMAGE\ \(23\).png");
+}
+.element2 {
+  background-image: url("../images/IMAGE\ \(24\).png");
+}
+.element3 {
+  background-image: url("../images/IMAGE\ \(25\).png");
+}
+
+/* Hover effekti */
+.element-child:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2);
+}
+
+.slider-btn {
+  background: #fff;
+  border: none;
+  border-radius: 12px;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+}
+
+.slider-btn:hover {
+  background: #ddd;
+}
+
+.character-slider {
+  position: relative; /* parentni relative qilamiz */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider-track {
+  display: flex;
+  gap: 20px;
+  overflow: hidden;
+}
+
+.slide {
+  flex: 0 0 auto;
+  border-radius: 15px;
+}
+.character-container {
+  max-width: 1200px; /* yoki o'zingiz xohlagan */
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem; /* chap va o‘ng taraf oralig‘i */
+  padding: 0 20px; /* yon tomonlardan ozgina joy qoldirish */
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%; /* o'rtaga */
+  transform: translateY(-50%); /* aniq o'rtaga tushishi uchun */
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  transition: background 0.3s ease;
+  z-index: 10; /* rasmdan tepada turishi uchun */
+}
+
+.slider-btn:hover {
+  background: #2563eb;
+}
+
+/* Chap tugma */
+.slider-btn.prev {
+  left: 10px;
+}
+
+/* O'ng tugma */
+.slider-btn.next {
+  right: 10px;
+}
+
+.slider-btn.prev {
+  left: -20px; /* sal ichkariga kirdi */
+}
+
+.slider-btn.next {
+  right: -20px; /* sal ichkariga kirdi */
+}
+
+@media (max-width: 1750px) {
+  .container2 {
+    padding: 30px 100px;
+    padding-left: 40px;
+  }
+
+  .character2 {
+    margin-bottom: 15px;
+  }
+}

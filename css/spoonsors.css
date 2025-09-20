@@ -1,0 +1,104 @@
+.brands-parent {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 130px;
+}
+
+.brands-childs {
+  background-color: #ffecb3;
+}
+
+.spoonsors {
+  background-color: #fdd04a;
+}
+
+.brand-child {
+  border: 10px solid #ffecb3;
+  border-radius: 10px;
+}
+
+.spoonsors-section {
+  padding-top: 128px;
+}
+.spoonsors-section h1 {
+  margin-bottom: 27px;
+  font-family: Orbitron;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 48px;
+  line-height: 58px;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+  max-width: 374px;
+  text-align: center;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.spoonsors-section p {
+  margin-bottom: 41px;
+  font-family: Orbitron;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0%;
+  text-align: center;
+  max-width: 576px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.brands-parent {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 100px;
+  overflow: hidden;
+  border: none;
+  background: white;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+button img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* 📱 Kichik ekranlar uchun */
+@media (max-width: 1024px) {
+  button {
+    width: 150px;
+    height: 90px;
+  }
+}
+
+@media (max-width: 768px) {
+  button {
+    width: 45%; /* 2ta button yonma-yon */
+    height: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  button {
+    width: 100%; /* faqat bitta button qatorda */
+    height: 70px;
+  }
+}
+
+@media (max-width: 1341) {
+  .brands-childs {
+    flex-wrap: wrap;
+  }
+}

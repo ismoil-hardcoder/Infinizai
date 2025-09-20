@@ -1,0 +1,84 @@
+.sniper-womens {
+  width: 100%;
+}
+
+.element-parent {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  min-height: 400px;
+}
+.sniper-womens {
+  width: 100%;
+}
+
+.element-parent {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  min-height: 80vh;
+}
+
+.element-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: "Orbitron", sans-serif;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+
+  /* 🔑 RESPONSIVE BACKGROUND STYLE */
+  background-size: cover; /* rasmni to‘liq qoplaydi */
+  background-position: center; /* markazdan joylashtiradi */
+  background-repeat: no-repeat; /* takrorlanmasin */
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.element-child:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2);
+}
+
+/* RESPONSIVE LAYOUT (Telefonlar uchun) */
+@media (max-width: 768px) {
+  .element-parent {
+    grid-template-columns: 1fr;
+  }
+  .element-child {
+    font-size: 28px;
+    min-height: 50vh; /* telefonlarda balandlikni kamaytir */
+  }
+}
+
+.element-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: "Orbitron", sans-serif;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Har bir qism uchun fon rasmlari */
+.element1 {
+  background-image: url("../images/IMAGE\ \(23\).png");
+}
+.element2 {
+  background-image: url("../images/IMAGE\ \(24\).png");
+}
+.element3 {
+  background-image: url("../images/IMAGE\ \(25\).png");
+}
+
+/* Hover effekti */
+.element-child:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2);
+}
